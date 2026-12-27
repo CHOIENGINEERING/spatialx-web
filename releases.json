@@ -1,0 +1,100 @@
+{
+  "_comment": "SpatialX 官网版本数据。发布新版本时，把新条目插到 releases 数组最前面（最新版在第一位）；以下划线开头的键会被前端忽略。下载链接 url 为真实地址后请同时删除 placeholder:true。",
+  "latest": "1.0",
+  "releases": [
+    {
+      "version": "1.0",
+      "date": "2026-12-27",
+      "tag": "stable",
+      "title": {
+        "zh": "首个公开版本",
+        "en": "First public release"
+      },
+      "summary": {
+        "zh": "本地优先的工程知识画布与可视化笔记工作台，免费开源（MIT License）。",
+        "en": "A local-first engineering knowledge canvas and visual note workspace. Free and open source under the MIT License."
+      },
+      "items": {
+        "zh": [
+          "多 Pocket 知识库与左侧文件树，按项目归档笔记",
+          "多 Flow 画布与 6 类形状节点，节点可分组、拖拽、缩放、替换类型",
+          "连线与箭头：直线 / 折线 / 曲线、实心 / 空心 / 双向箭头、语义关系标签",
+          "富文本、LaTeX 公式、代码块、媒体块（图片 / GIF / 视频）、表格块",
+          "滑块参数与公式绑定实时联动，函数图块，流程嵌入与迷你图表交互块",
+          "2D / 3D 全局知识图谱，全局搜索、反向链接、撤销重做与历史记录",
+          "浅色 / 深色主题与工具栏、文件树、文档面板密度调节",
+          "便捷托盘与轮盘菜单（Pie Menu）快速操作",
+          "本地离线 / PWA：可安装到桌面，离线使用，不依赖云端 API"
+        ],
+        "en": [
+          "Multiple Pocket knowledge bases with a file tree for project-based notes",
+          "Multiple Flow canvases with 6 shape categories; nodes support grouping, dragging, resizing and type replacement",
+          "Connections and arrows: straight / orthogonal / curved routes, solid / hollow / double arrowheads, semantic relation labels",
+          "Rich text, LaTeX formulas, code blocks, media blocks (image / GIF / video) and table blocks",
+          "Slider parameters bound to formulas with live evaluation, function plots, Flow embeds and mini-chart interactive blocks",
+          "2D / 3D global knowledge graph, global search, backlinks, undo/redo and history",
+          "Light / dark themes with adjustable density for toolbar, file tree and document panel",
+          "Quick tray and Pie Menu for fast actions",
+          "Local offline / PWA: installable, works offline, no cloud API dependency"
+        ]
+      },
+      "downloads": [
+        {
+          "label": { "zh": "Windows 版 ZIP（本站直链）", "en": "Windows build ZIP (this site)" },
+          "url": "downloads/SpatialX-v1.0.0.zip"
+        },
+        {
+          "label": { "zh": "备用：GitHub Release ZIP", "en": "Backup: GitHub Release ZIP" },
+          "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.0/SpatialX-v1.0.0.zip"
+        },
+        {
+          "label": { "zh": "GitHub Releases 页面", "en": "GitHub Releases page" },
+          "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.0"
+        },
+        {
+          "label": { "zh": "GitHub 源码仓库", "en": "GitHub repository" },
+          "url": "https://github.com/CHOIENGINEERING/SpatialX"
+        }
+      ]
+    }
+  ],
+  "_upcoming_examples": {
+    "_comment": "示例模板：以后发布 1.1.1 / 1.1.2 时，从下面复制一条（去掉下划线不要）粘贴到 releases 数组最前面，改版本号、日期、文案和下载链接即可；latest 同步改成新版本号。",
+    "1.1.1": {
+      "version": "1.1.1",
+      "date": "2027-01-15",
+      "tag": "stable",
+      "title": { "zh": "维护更新", "en": "Maintenance update" },
+      "summary": {
+        "zh": "小版本修复与体验改进。",
+        "en": "Patch release with fixes and polish."
+      },
+      "items": {
+        "zh": ["修复若干已知问题", "改进画布交互细节"],
+        "en": ["Fixed several known issues", "Polished canvas interactions"]
+      },
+      "downloads": [
+        { "label": { "zh": "Windows 版", "en": "Windows build" }, "url": "#", "placeholder": true },
+        { "label": { "zh": "PWA 在线版", "en": "PWA web app" }, "url": "#", "placeholder": true }
+      ]
+    },
+    "1.1.2": {
+      "version": "1.1.2",
+      "date": "2027-02-01",
+      "tag": "preview",
+      "title": { "zh": "预览版本", "en": "Preview release" },
+      "summary": {
+        "zh": "下一阶段功能的预览版本，欢迎反馈。",
+        "en": "Preview of upcoming features; feedback welcome."
+      },
+      "items": {
+        "zh": ["新增功能预览", "已知问题修复"],
+        "en": ["Preview of new features", "Known issue fixes"]
+      },
+      "downloads": [
+        { "label": { "zh": "Windows 版", "en": "Windows build" }, "url": "#", "placeholder": true },
+        { "label": { "zh": "GitHub Releases", "en": "GitHub Releases" }, "url": "#", "placeholder": true }
+      ]
+    }
+  }
+}
