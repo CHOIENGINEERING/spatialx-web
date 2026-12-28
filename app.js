@@ -20,27 +20,32 @@
         tag: 'stable',
         title: { zh: '桌面安装版 v1.0.1', en: 'Desktop installer v1.0.1' },
         summary: {
-          zh: '新增 Windows 桌面安装包：下载后双击安装即可打开 SpatialX，不需要 Node.js、run.bat 或终端。',
-          en: 'Adds the Windows desktop installer: download, double-click, and SpatialX opens directly — no Node.js, no run.bat, no terminal.'
+          zh: '新增 Windows 与 macOS 桌面安装包：下载后双击/拖入即可打开 SpatialX，不需要 Node.js、run.bat 或终端。',
+          en: 'Adds Windows and macOS desktop installers: download and open SpatialX directly — no Node.js, no run.bat, no terminal.'
         },
         items: {
           zh: [
             'Windows 桌面安装包（SpatialX-Setup-1.0.1.exe）与便携版 exe，自动启动本地服务并直接打开窗口',
-            '关闭窗口自动退出本地服务，数据保存在用户目录（Windows %APPDATA%\\SpatialX）',
-            'macOS dmg 构建配置与 GitHub Actions 已准备（需在 Mac / Actions 构建签名，暂未发布）',
+            'macOS 桌面安装包：SpatialX-1.0.1-mac-arm64.dmg（Apple Silicon）与 SpatialX-1.0.1-mac-x64.dmg（Intel），另附对应 .zip',
+            'macOS 包未签名 / 未公证：首次打开请右键 SpatialX.app → 打开 → 打开，或到 系统设置 → 隐私与安全性 → 仍要打开',
+            '关闭窗口自动退出本地服务，数据保存在用户目录（Windows %APPDATA%\\SpatialX，macOS ~/Library/Application Support/SpatialX）',
             '保留源码 ZIP、PWA 与手动 node server.js 方式作为备用'
           ],
           en: [
             'Windows desktop installer (SpatialX-Setup-1.0.1.exe) and portable exe; starts the local server and opens the window directly',
-            'Closing the window stops the local server automatically; data is stored in userData (Windows %APPDATA%\\SpatialX)',
-            'macOS dmg build config + GitHub Actions workflow prepared (must be built/signed on macOS or Actions; not published yet)',
+            'macOS desktop installers: SpatialX-1.0.1-mac-arm64.dmg (Apple Silicon) and SpatialX-1.0.1-mac-x64.dmg (Intel), plus matching .zip archives',
+            'macOS builds are NOT signed or notarized: on first launch right-click SpatialX.app → Open → Open, or allow it in System Settings → Privacy & Security',
+            'Closing the window stops the local server automatically; data is stored in userData (Windows %APPDATA%\\SpatialX, macOS ~/Library/Application Support/SpatialX)',
             'Source ZIP, PWA and manual node server.js remain available as backups'
           ]
         },
         downloads: [
           { label: { zh: 'Windows 桌面安装包（Setup .exe，推荐）', en: 'Windows desktop installer (Setup .exe, recommended)' }, url: 'https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Setup-1.0.1.exe' },
           { label: { zh: 'Windows 便携版（单文件 exe，免安装）', en: 'Windows portable (single .exe, no install)' }, url: 'https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Portable-1.0.1.exe' },
-          { label: { zh: 'macOS 安装包（.dmg，构建中）', en: 'macOS installer (.dmg, build in progress)' }, url: 'https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.1' },
+          { label: { zh: 'macOS 安装包 · Apple Silicon（arm64 .dmg，未签名）', en: 'macOS installer · Apple Silicon (arm64 .dmg, unsigned)' }, url: 'https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-arm64.dmg' },
+          { label: { zh: 'macOS 安装包 · Intel（x64 .dmg，未签名）', en: 'macOS installer · Intel (x64 .dmg, unsigned)' }, url: 'https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-x64.dmg' },
+          { label: { zh: 'macOS ZIP 备用 · Apple Silicon', en: 'macOS ZIP backup · Apple Silicon' }, url: 'https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-arm64.zip' },
+          { label: { zh: 'macOS ZIP 备用 · Intel', en: 'macOS ZIP backup · Intel' }, url: 'https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-x64.zip' },
           { label: { zh: '备用：源码 ZIP（本站直链）', en: 'Backup: source ZIP (this site)' }, url: 'downloads/SpatialX-v1.0.1.zip' },
           { label: { zh: '备用：GitHub Release ZIP', en: 'Backup: GitHub Release ZIP' }, url: 'https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-v1.0.1.zip' },
           { label: { zh: 'GitHub Releases 页面', en: 'GitHub Releases page' }, url: 'https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.1' },
@@ -108,7 +113,7 @@
       'plat.pc': '桌面 PC',
       'plat.roadmap': '路线图',
       'hero.download': '下载 Windows 安装包 v1.0.1',
-      'hero.mac': 'macOS 版 · 构建中（查看 Releases）',
+      'hero.mac': '下载 macOS 安装包（Apple Silicon .dmg）',
       'hero.zip': '备用：ZIP / 手动方式',
       'hero.releases': '备用：GitHub Releases',
       'hero.note': '下载直接安装桌面版 · 无需 Node.js · 无需 run.bat · 无需开终端 · 数据保存在本地',
@@ -119,9 +124,12 @@
       'start.win.d': '下载 SpatialX-Setup-1.0.1.exe（约 80 MB），双击安装后从开始菜单启动 SpatialX 窗口；数据保存在 %APPDATA%\\SpatialX。',
       'start.win.btn': '下载 Windows 安装包',
       'start.win.portable': '或下载便携版 exe（免安装）',
-      'start.mac.t': 'macOS 桌面版',
-      'start.mac.d': 'macOS 安装包（.dmg）构建中：需要在 Mac 或 GitHub Actions 上构建/签名，暂未发布。可先查看 GitHub Releases。',
-      'start.mac.btn': '查看 Releases（构建中）',
+      'start.mac.t': 'macOS 桌面版（Apple Silicon / Intel）',
+      'start.mac.d': '下载 .dmg 打开后把 SpatialX 拖进「应用程序」。未签名 / 未公证：首次打开请右键（或 Control 点按）SpatialX.app → 打开 → 打开，或到 系统设置 → 隐私与安全性 → 仍要打开。数据保存在 ~/Library/Application Support/SpatialX。',
+      'start.mac.arm': '下载 Apple Silicon 版（.dmg）',
+      'start.mac.x64': '下载 Intel 版（.dmg）',
+      'start.mac.ziparm': 'ZIP 备用（Apple Silicon）',
+      'start.mac.zipx64': 'ZIP 备用（Intel）',
       'start.zip.t': '备用：ZIP / PWA / 手动 node',
       'start.zip.d': '源码 ZIP（约 2 MB）解压后双击 run.bat 或执行 node server.js（需 Node.js 18+），浏览器打开 http://localhost:8000；浏览器里可「安装应用」为 PWA。仅作备用。',
       'start.zip.btn': '下载 ZIP（本站直链）',
@@ -197,7 +205,7 @@
       'footer.tag': '本地优先的工程知识画布',
       'footer.about': '关于',
       'footer.download': '下载',
-      'footer.platform': '支持 Windows / PWA'
+      'footer.platform': '支持 Windows 桌面版 / macOS 桌面版（Apple Silicon + Intel）/ PWA 备用'
     },
     en: {
       'meta.title': 'SpatialX — Local-first engineering knowledge canvas',
@@ -215,7 +223,7 @@
       'plat.pc': 'Desktop PC',
       'plat.roadmap': 'Roadmap',
       'hero.download': 'Download Windows installer v1.0.1',
-      'hero.mac': 'macOS build · in progress (Releases)',
+      'hero.mac': 'Download macOS installer (Apple Silicon .dmg)',
       'hero.zip': 'Backup: ZIP / manual mode',
       'hero.releases': 'Backup: GitHub Releases',
       'hero.note': 'Install the desktop app directly · No Node.js · No run.bat · No terminal · Data stays local',
@@ -226,9 +234,12 @@
       'start.win.d': 'Download SpatialX-Setup-1.0.1.exe (~80 MB), install it, then launch SpatialX from the Start Menu; data is stored in %APPDATA%\\SpatialX.',
       'start.win.btn': 'Download Windows installer',
       'start.win.portable': 'or portable .exe (no installation)',
-      'start.mac.t': 'macOS desktop',
-      'start.mac.d': 'macOS .dmg build in progress: must be built/signed on a Mac or via GitHub Actions; not published yet. Check GitHub Releases.',
-      'start.mac.btn': 'View Releases (in progress)',
+      'start.mac.t': 'macOS desktop (Apple Silicon / Intel)',
+      'start.mac.d': 'Open the .dmg and drag SpatialX into Applications. NOT signed / NOT notarized: on first launch right-click (or Control-click) SpatialX.app → Open → Open, or allow it in System Settings → Privacy & Security. Data is stored in ~/Library/Application Support/SpatialX.',
+      'start.mac.arm': 'Download Apple Silicon (.dmg)',
+      'start.mac.x64': 'Download Intel (.dmg)',
+      'start.mac.ziparm': 'ZIP backup (Apple Silicon)',
+      'start.mac.zipx64': 'ZIP backup (Intel)',
       'start.zip.t': 'Backup: ZIP / PWA / manual node',
       'start.zip.d': 'Source ZIP (~2 MB): extract, then double-click run.bat or run node server.js (Node.js 18+), open http://localhost:8000 in the browser; you can also “Install app” as a PWA. Backup only.',
       'start.zip.btn': 'Download ZIP (this site)',
@@ -304,7 +315,7 @@
       'footer.tag': 'Local-first engineering knowledge canvas',
       'footer.about': 'About',
       'footer.download': 'Download',
-      'footer.platform': 'Supports Windows desktop / macOS (in progress) / PWA backup'
+      'footer.platform': 'Supports Windows desktop / macOS desktop (Apple Silicon + Intel) / PWA backup'
     }
   };
 

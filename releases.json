@@ -11,50 +11,94 @@
         "en": "Desktop installer v1.0.1"
       },
       "summary": {
-        "zh": "新增 Windows 桌面安装包：下载后双击安装即可打开 SpatialX，不需要 Node.js、run.bat 或终端。",
-        "en": "Adds the Windows desktop installer: download, double-click, and SpatialX opens directly — no Node.js, no run.bat, no terminal."
+        "zh": "新增 Windows 与 macOS 桌面安装包：下载后双击/拖入即可打开 SpatialX，不需要 Node.js、run.bat 或终端。",
+        "en": "Adds Windows and macOS desktop installers: download and open SpatialX directly — no Node.js, no run.bat, no terminal."
       },
       "items": {
         "zh": [
           "Windows 桌面安装包（SpatialX-Setup-1.0.1.exe）与便携版 exe，自动启动本地服务并直接打开窗口",
+          "macOS 桌面安装包：SpatialX-1.0.1-mac-arm64.dmg（Apple Silicon）与 SpatialX-1.0.1-mac-x64.dmg（Intel），另附对应 .zip",
+          "macOS 包未签名 / 未公证：首次打开请右键 SpatialX.app → 打开 → 打开，或到 系统设置 → 隐私与安全性 → 仍要打开",
           "关闭窗口自动退出本地服务，数据保存在用户目录（Windows %APPDATA%\\SpatialX，macOS ~/Library/Application Support/SpatialX）",
-          "macOS dmg 构建配置与 GitHub Actions 已准备（需在 Mac / Actions 构建签名，暂未发布）",
           "保留源码 ZIP、PWA 与手动 node server.js 方式作为备用"
         ],
         "en": [
           "Windows desktop installer (SpatialX-Setup-1.0.1.exe) and portable exe; starts the local server and opens the window directly",
+          "macOS desktop installers: SpatialX-1.0.1-mac-arm64.dmg (Apple Silicon) and SpatialX-1.0.1-mac-x64.dmg (Intel), plus matching .zip archives",
+          "macOS builds are NOT signed or notarized: on first launch right-click SpatialX.app → Open → Open, or allow it in System Settings → Privacy & Security",
           "Closing the window stops the local server automatically; data is stored in userData (Windows %APPDATA%\\SpatialX, macOS ~/Library/Application Support/SpatialX)",
-          "macOS dmg build config + GitHub Actions workflow prepared (must be built/signed on macOS or Actions; not published yet)",
           "Source ZIP, PWA and manual node server.js remain available as backups"
         ]
       },
       "downloads": [
         {
-          "label": { "zh": "Windows 桌面安装包（Setup .exe，推荐）", "en": "Windows desktop installer (Setup .exe, recommended)" },
+          "label": {
+            "zh": "Windows 桌面安装包（Setup .exe，推荐）",
+            "en": "Windows desktop installer (Setup .exe, recommended)"
+          },
           "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Setup-1.0.1.exe"
         },
         {
-          "label": { "zh": "Windows 便携版（单文件 exe，免安装）", "en": "Windows portable (single .exe, no install)" },
+          "label": {
+            "zh": "Windows 便携版（单文件 exe，免安装）",
+            "en": "Windows portable (single .exe, no install)"
+          },
           "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Portable-1.0.1.exe"
         },
         {
-          "label": { "zh": "macOS 安装包（.dmg，构建中）", "en": "macOS installer (.dmg, build in progress)" },
-          "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.1"
+          "label": {
+            "zh": "macOS 安装包 · Apple Silicon（arm64 .dmg，未签名）",
+            "en": "macOS installer · Apple Silicon (arm64 .dmg, unsigned)"
+          },
+          "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-arm64.dmg"
         },
         {
-          "label": { "zh": "备用：源码 ZIP（本站直链）", "en": "Backup: source ZIP (this site)" },
+          "label": {
+            "zh": "macOS 安装包 · Intel（x64 .dmg，未签名）",
+            "en": "macOS installer · Intel (x64 .dmg, unsigned)"
+          },
+          "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-x64.dmg"
+        },
+        {
+          "label": {
+            "zh": "macOS ZIP 备用 · Apple Silicon",
+            "en": "macOS ZIP backup · Apple Silicon"
+          },
+          "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-arm64.zip"
+        },
+        {
+          "label": {
+            "zh": "macOS ZIP 备用 · Intel",
+            "en": "macOS ZIP backup · Intel"
+          },
+          "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-x64.zip"
+        },
+        {
+          "label": {
+            "zh": "备用：源码 ZIP（本站直链）",
+            "en": "Backup: source ZIP (this site)"
+          },
           "url": "downloads/SpatialX-v1.0.1.zip"
         },
         {
-          "label": { "zh": "备用：GitHub Release ZIP", "en": "Backup: GitHub Release ZIP" },
+          "label": {
+            "zh": "备用：GitHub Release ZIP",
+            "en": "Backup: GitHub Release ZIP"
+          },
           "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-v1.0.1.zip"
         },
         {
-          "label": { "zh": "GitHub Releases 页面", "en": "GitHub Releases page" },
+          "label": {
+            "zh": "GitHub Releases 页面",
+            "en": "GitHub Releases page"
+          },
           "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.1"
         },
         {
-          "label": { "zh": "GitHub 源码仓库", "en": "GitHub repository" },
+          "label": {
+            "zh": "GitHub 源码仓库",
+            "en": "GitHub repository"
+          },
           "url": "https://github.com/CHOIENGINEERING/SpatialX"
         }
       ]
@@ -97,19 +141,31 @@
       },
       "downloads": [
         {
-          "label": { "zh": "Windows 版 ZIP（本站直链）", "en": "Windows build ZIP (this site)" },
+          "label": {
+            "zh": "Windows 版 ZIP（本站直链）",
+            "en": "Windows build ZIP (this site)"
+          },
           "url": "downloads/SpatialX-v1.0.0.zip"
         },
         {
-          "label": { "zh": "备用：GitHub Release ZIP", "en": "Backup: GitHub Release ZIP" },
+          "label": {
+            "zh": "备用：GitHub Release ZIP",
+            "en": "Backup: GitHub Release ZIP"
+          },
           "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.0/SpatialX-v1.0.0.zip"
         },
         {
-          "label": { "zh": "GitHub Releases 页面", "en": "GitHub Releases page" },
+          "label": {
+            "zh": "GitHub Releases 页面",
+            "en": "GitHub Releases page"
+          },
           "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.0"
         },
         {
-          "label": { "zh": "GitHub 源码仓库", "en": "GitHub repository" },
+          "label": {
+            "zh": "GitHub 源码仓库",
+            "en": "GitHub repository"
+          },
           "url": "https://github.com/CHOIENGINEERING/SpatialX"
         }
       ]
@@ -121,18 +177,39 @@
       "version": "1.1.1",
       "date": "2027-01-15",
       "tag": "stable",
-      "title": { "zh": "维护更新", "en": "Maintenance update" },
+      "title": {
+        "zh": "维护更新",
+        "en": "Maintenance update"
+      },
       "summary": {
         "zh": "小版本修复与体验改进。",
         "en": "Patch release with fixes and polish."
       },
       "items": {
-        "zh": ["修复若干已知问题", "改进画布交互细节"],
-        "en": ["Fixed several known issues", "Polished canvas interactions"]
+        "zh": [
+          "修复若干已知问题",
+          "改进画布交互细节"
+        ],
+        "en": [
+          "Fixed several known issues",
+          "Polished canvas interactions"
+        ]
       },
       "downloads": [
-        { "label": { "zh": "Windows 安装包", "en": "Windows installer" }, "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.1.1/SpatialX-Setup-1.1.1.exe" },
-        { "label": { "zh": "备用：源码 ZIP", "en": "Backup: source ZIP" }, "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.1.1/SpatialX-v1.1.1.zip" }
+        {
+          "label": {
+            "zh": "Windows 安装包",
+            "en": "Windows installer"
+          },
+          "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.1.1/SpatialX-Setup-1.1.1.exe"
+        },
+        {
+          "label": {
+            "zh": "备用：源码 ZIP",
+            "en": "Backup: source ZIP"
+          },
+          "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.1.1/SpatialX-v1.1.1.zip"
+        }
       ]
     }
   }

@@ -77,6 +77,11 @@
             <span class="plat-state" data-i18n="plat.supported">已支持</span>
           </li>
           <li class="plat plat-ok">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.5 3c.1 1.2-.4 2.3-1.1 3.1-.7.8-1.9 1.4-3 1.3-.1-1.1.4-2.3 1.1-3 .7-.8 1.9-1.4 3-1.4zM20 17.2c-.6 1.3-1.3 2.6-2.3 3.7-.9.9-1.9 1.1-2.8.7-.9-.4-1.7-.4-2.6 0-1 .4-1.9.2-2.8-.7-1.8-1.8-3.1-4.9-2.5-7.4.4-1.7 1.7-2.8 3.2-2.9.9-.1 1.7.4 2.3.4.6 0 1.6-.5 2.7-.4 1.1.1 2 .6 2.6 1.5-2.2 1.3-1.9 4 .2 5.1z"></path></svg>
+            <span>macOS</span>
+            <span class="plat-state" data-i18n="plat.supported">已支持</span>
+          </li>
+          <li class="plat plat-ok">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"></rect><path d="M8 21h8M12 17v4"></path></svg>
             <span data-i18n="plat.pc">桌面 PC</span>
             <span class="plat-state" data-i18n="plat.supported">已支持</span>
@@ -98,7 +103,7 @@
 
         <div class="hero-cta">
           <a id="download-primary" class="btn btn-primary btn-lg" href="https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Setup-1.0.1.exe" data-i18n="hero.download">下载 Windows 安装包 v1.0.1</a>
-          <a id="download-mac" class="btn btn-ghost btn-lg" href="https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.1" target="_blank" rel="noopener noreferrer" data-i18n="hero.mac">macOS 版 · 构建中（查看 Releases）</a>
+          <a id="download-mac" class="btn btn-ghost btn-lg" href="https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-arm64.dmg" target="_blank" rel="noopener noreferrer" data-i18n="hero.mac">下载 macOS 安装包（Apple Silicon .dmg）</a>
           <a class="btn btn-ghost btn-lg" href="#start" data-i18n="hero.zip">备用：ZIP / 手动方式</a>
         </div>
         <p class="hero-note" data-i18n="hero.note">下载直接安装桌面版 · 无需 Node.js · 无需 run.bat · 无需开终端 · 数据保存在本地</p>
@@ -123,10 +128,16 @@
             <p><a href="https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Portable-1.0.1.exe" target="_blank" rel="noopener noreferrer" data-i18n="start.win.portable">或下载便携版 exe（免安装）</a></p>
           </article>
           <article class="card feature-card">
-            <h3 data-i18n="start.mac.t">macOS 桌面版</h3>
-            <p data-i18n="start.mac.d">macOS 安装包（.dmg）构建中：需要在 Mac 或 GitHub Actions 上构建/签名，暂未发布。可先查看 GitHub Releases。</p>
+            <h3 data-i18n="start.mac.t">macOS 桌面版（Apple Silicon / Intel）</h3>
+            <p data-i18n="start.mac.d">下载 .dmg 打开后把 SpatialX 拖进「应用程序」。未签名 / 未公证：首次打开请右键（或 Control 点按）SpatialX.app → 打开 → 打开，或到 系统设置 → 隐私与安全性 → 仍要打开。数据保存在 ~/Library/Application Support/SpatialX。</p>
             <p>
-              <a class="btn btn-ghost" href="https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.1" target="_blank" rel="noopener noreferrer" data-i18n="start.mac.btn">查看 Releases（构建中）</a>
+              <a class="btn btn-primary" href="https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-arm64.dmg" target="_blank" rel="noopener noreferrer" data-i18n="start.mac.arm">下载 Apple Silicon 版（.dmg）</a>
+              <a class="btn btn-ghost" href="https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-x64.dmg" target="_blank" rel="noopener noreferrer" data-i18n="start.mac.x64">下载 Intel 版（.dmg）</a>
+            </p>
+            <p>
+              <a href="https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-arm64.zip" target="_blank" rel="noopener noreferrer" data-i18n="start.mac.ziparm">ZIP 备用（Apple Silicon）</a>
+              <span class="dot" aria-hidden="true">·</span>
+              <a href="https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-x64.zip" target="_blank" rel="noopener noreferrer" data-i18n="start.mac.zipx64">ZIP 备用（Intel）</a>
             </p>
           </article>
           <article class="card feature-card">
@@ -374,7 +385,7 @@
         <a href="https://github.com/CHOIENGINEERING/SpatialX" target="_blank" rel="noopener noreferrer" data-i18n="nav.github">GitHub</a>
       </nav>
       <p class="footer-meta">
-        <span data-i18n="footer.platform">支持 Windows 桌面版 / macOS（构建中）/ PWA 备用</span>
+        <span data-i18n="footer.platform">支持 Windows 桌面版 / macOS 桌面版（Apple Silicon + Intel）/ PWA 备用</span>
         <span class="dot" aria-hidden="true">·</span>
         <span>© 2026 SpatialX</span>
         <span class="dot" aria-hidden="true">·</span>

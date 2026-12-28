@@ -18,7 +18,9 @@ SpatialX 的独立下载官网：纯 HTML / CSS / JS，无构建步骤、无外�
 - 下载页：https://choiengineering.github.io/spatialx-web/
 - Windows 桌面安装包（主下载，GitHub Release 直链）：https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Setup-1.0.1.exe
 - Windows 便携版 exe：https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Portable-1.0.1.exe
-- macOS 安装包：构建中（需在 Mac / GitHub Actions 构建签名，暂未发布）
+- macOS 安装包 · Apple Silicon（未签名，右键 → 打开）：https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-arm64.dmg
+- macOS 安装包 · Intel（未签名，右键 → 打开）：https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-x64.dmg
+- macOS ZIP 备用：https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-arm64.zip · https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-1.0.1-mac-x64.zip
 - 备用：本站源码 ZIP 直链：https://choiengineering.github.io/spatialx-web/downloads/SpatialX-v1.0.1.zip
 - 备用：GitHub Release ZIP：https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-v1.0.1.zip
 - Release 页：https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.1
@@ -81,6 +83,6 @@ python -m http.server 8080
 ## 说明
 
 - 功能网格只列 v1.0 真实已有能力；Pro / Pro Max 区域明确标注「规划中 · Roadmap」，并声明 v1.0 免费开源、暂不设付费墙，未来再考虑月 / 年订阅。
-- 平台徽章：Windows / 桌面 PC / PWA 标注「已支持」，Android / iOS 标注「路线图」；主推 Windows 桌面安装包，macOS 标注构建中。
+- 平台徽章：Windows / 桌面 PC / macOS / PWA 标注「已支持」，Android / iOS 标注「路线图」；主推 Windows 桌面安装包，macOS 提供 arm64（Apple Silicon）与 x64（Intel）dmg（未签名 / 未公证，首次打开需右键 → 打开，或系统设置 → 隐私与安全性 → 仍要打开）。
 - 主题默认跟随系统 `prefers-color-scheme`，手动切换后记在 `localStorage`（`spatialx_theme`）；语言记在 `spatialx_lang`。
 - 许可：MIT License。
