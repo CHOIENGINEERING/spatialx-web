@@ -60,7 +60,7 @@
     <section class="hero">
       <div class="container hero-inner">
         <p class="eyebrow">
-          <span>v1.0</span>
+          <span>v1.0.1</span>
           <span class="dot" aria-hidden="true">·</span>
           <span data-i18n="hero.eyebrow.local">本地优先</span>
           <span class="dot" aria-hidden="true">·</span>
@@ -97,10 +97,11 @@
         </ul>
 
         <div class="hero-cta">
-          <a id="download-primary" class="btn btn-primary btn-lg" href="downloads/SpatialX-v1.0.0.zip" download="SpatialX-v1.0.0.zip" data-i18n="hero.download">下载 v1.0</a>
-          <a class="btn btn-ghost btn-lg" href="https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer" data-i18n="hero.releases">备用：GitHub Releases</a>
+          <a id="download-primary" class="btn btn-primary btn-lg" href="https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Setup-1.0.1.exe" data-i18n="hero.download">下载 Windows 安装包 v1.0.1</a>
+          <a id="download-mac" class="btn btn-ghost btn-lg" href="https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.1" target="_blank" rel="noopener noreferrer" data-i18n="hero.mac">macOS 版 · 构建中（查看 Releases）</a>
+          <a class="btn btn-ghost btn-lg" href="#start" data-i18n="hero.zip">备用：ZIP / 手动方式</a>
         </div>
-        <p class="hero-note" data-i18n="hero.note">免费开源 · 无需账号 · 不依赖云端 API · 数据保存在本地</p>
+        <p class="hero-note" data-i18n="hero.note">下载直接安装桌面版 · 无需 Node.js · 无需 run.bat · 无需开终端 · 数据保存在本地</p>
       </div>
     </section>
 
@@ -108,16 +109,34 @@
     <section id="start" class="section">
       <div class="container">
         <div class="section-head">
-          <p class="section-kicker" data-i18n="start.kicker">快速开始</p>
-          <h2 class="section-title" data-i18n="start.title">四步跑起来</h2>
-          <p class="section-desc" data-i18n="start.desc">Windows / PC 本地运行，需要 Node.js 18 或更高版本；运行时零 npm 依赖。</p>
+          <p class="section-kicker" data-i18n="start.kicker">直接安装</p>
+          <h2 class="section-title" data-i18n="start.title">下载安装包，双击安装即可</h2>
+          <p class="section-desc" data-i18n="start.desc">主推桌面版安装包，不需要手动开终端。原 ZIP / PWA / node server.js 方式保留为备用。</p>
         </div>
-        <ol class="start-steps">
-          <li><span class="step-num">1</span><span data-i18n="start.s1">下载 SpatialX-v1.0.0.zip（页面顶部「下载 v1.0」按钮，本站直链；下载失败时用 GitHub Releases 备用链接）</span></li>
-          <li><span class="step-num">2</span><span data-i18n="start.s2">解压到 SpatialX 目录（例如 D:\SpatialX，解压后应能看到 server.js 与 run.bat）</span></li>
-          <li><span class="step-num">3</span><span data-i18n="start.s3">双击 run.bat，或在 SpatialX 目录执行：cd /d &lt;你的路径&gt;\SpatialX 然后运行 node server.js</span></li>
-          <li><span class="step-num">4</span><span data-i18n="start.s4">打开浏览器访问 http://localhost:8000</span></li>
-        </ol>
+        <div class="feature-grid">
+          <article class="card feature-card">
+            <h3 data-i18n="start.win.t">Windows 桌面版（推荐）</h3>
+            <p data-i18n="start.win.d">下载 SpatialX-Setup-1.0.1.exe（约 80 MB），双击安装后从开始菜单启动 SpatialX 窗口；数据保存在 %APPDATA%\SpatialX。</p>
+            <p>
+              <a class="btn btn-primary" href="https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Setup-1.0.1.exe" data-i18n="start.win.btn">下载 Windows 安装包</a>
+            </p>
+            <p><a href="https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Portable-1.0.1.exe" target="_blank" rel="noopener noreferrer" data-i18n="start.win.portable">或下载便携版 exe（免安装）</a></p>
+          </article>
+          <article class="card feature-card">
+            <h3 data-i18n="start.mac.t">macOS 桌面版</h3>
+            <p data-i18n="start.mac.d">macOS 安装包（.dmg）构建中：需要在 Mac 或 GitHub Actions 上构建/签名，暂未发布。可先查看 GitHub Releases。</p>
+            <p>
+              <a class="btn btn-ghost" href="https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.1" target="_blank" rel="noopener noreferrer" data-i18n="start.mac.btn">查看 Releases（构建中）</a>
+            </p>
+          </article>
+          <article class="card feature-card">
+            <h3 data-i18n="start.zip.t">备用：ZIP / PWA / 手动 node</h3>
+            <p data-i18n="start.zip.d">源码 ZIP（约 2 MB）解压后双击 run.bat 或执行 node server.js（需 Node.js 18+），浏览器打开 http://localhost:8000；浏览器里可「安装应用」为 PWA。仅作备用。</p>
+            <p>
+              <a class="btn btn-ghost" href="downloads/SpatialX-v1.0.1.zip" download="SpatialX-v1.0.1.zip" data-i18n="start.zip.btn">下载 ZIP（本站直链）</a>
+            </p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -355,7 +374,7 @@
         <a href="https://github.com/CHOIENGINEERING/SpatialX" target="_blank" rel="noopener noreferrer" data-i18n="nav.github">GitHub</a>
       </nav>
       <p class="footer-meta">
-        <span data-i18n="footer.platform">支持 Windows / PWA</span>
+        <span data-i18n="footer.platform">支持 Windows 桌面版 / macOS（构建中）/ PWA 备用</span>
         <span class="dot" aria-hidden="true">·</span>
         <span>© 2026 SpatialX</span>
         <span class="dot" aria-hidden="true">·</span>

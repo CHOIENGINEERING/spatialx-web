@@ -1,7 +1,64 @@
 {
   "_comment": "SpatialX 官网版本数据。发布新版本时，把新条目插到 releases 数组最前面（最新版在第一位）；以下划线开头的键会被前端忽略。下载链接 url 为真实地址后请同时删除 placeholder:true。",
-  "latest": "1.0",
+  "latest": "1.0.1",
   "releases": [
+    {
+      "version": "1.0.1",
+      "date": "2026-12-28",
+      "tag": "stable",
+      "title": {
+        "zh": "桌面安装版 v1.0.1",
+        "en": "Desktop installer v1.0.1"
+      },
+      "summary": {
+        "zh": "新增 Windows 桌面安装包：下载后双击安装即可打开 SpatialX，不需要 Node.js、run.bat 或终端。",
+        "en": "Adds the Windows desktop installer: download, double-click, and SpatialX opens directly — no Node.js, no run.bat, no terminal."
+      },
+      "items": {
+        "zh": [
+          "Windows 桌面安装包（SpatialX-Setup-1.0.1.exe）与便携版 exe，自动启动本地服务并直接打开窗口",
+          "关闭窗口自动退出本地服务，数据保存在用户目录（Windows %APPDATA%\\SpatialX，macOS ~/Library/Application Support/SpatialX）",
+          "macOS dmg 构建配置与 GitHub Actions 已准备（需在 Mac / Actions 构建签名，暂未发布）",
+          "保留源码 ZIP、PWA 与手动 node server.js 方式作为备用"
+        ],
+        "en": [
+          "Windows desktop installer (SpatialX-Setup-1.0.1.exe) and portable exe; starts the local server and opens the window directly",
+          "Closing the window stops the local server automatically; data is stored in userData (Windows %APPDATA%\\SpatialX, macOS ~/Library/Application Support/SpatialX)",
+          "macOS dmg build config + GitHub Actions workflow prepared (must be built/signed on macOS or Actions; not published yet)",
+          "Source ZIP, PWA and manual node server.js remain available as backups"
+        ]
+      },
+      "downloads": [
+        {
+          "label": { "zh": "Windows 桌面安装包（Setup .exe，推荐）", "en": "Windows desktop installer (Setup .exe, recommended)" },
+          "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Setup-1.0.1.exe"
+        },
+        {
+          "label": { "zh": "Windows 便携版（单文件 exe，免安装）", "en": "Windows portable (single .exe, no install)" },
+          "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Portable-1.0.1.exe"
+        },
+        {
+          "label": { "zh": "macOS 安装包（.dmg，构建中）", "en": "macOS installer (.dmg, build in progress)" },
+          "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.1"
+        },
+        {
+          "label": { "zh": "备用：源码 ZIP（本站直链）", "en": "Backup: source ZIP (this site)" },
+          "url": "downloads/SpatialX-v1.0.1.zip"
+        },
+        {
+          "label": { "zh": "备用：GitHub Release ZIP", "en": "Backup: GitHub Release ZIP" },
+          "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-v1.0.1.zip"
+        },
+        {
+          "label": { "zh": "GitHub Releases 页面", "en": "GitHub Releases page" },
+          "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.1"
+        },
+        {
+          "label": { "zh": "GitHub 源码仓库", "en": "GitHub repository" },
+          "url": "https://github.com/CHOIENGINEERING/SpatialX"
+        }
+      ]
+    },
     {
       "version": "1.0",
       "date": "2026-12-27",
@@ -74,26 +131,8 @@
         "en": ["Fixed several known issues", "Polished canvas interactions"]
       },
       "downloads": [
-        { "label": { "zh": "Windows 版", "en": "Windows build" }, "url": "#", "placeholder": true },
-        { "label": { "zh": "PWA 在线版", "en": "PWA web app" }, "url": "#", "placeholder": true }
-      ]
-    },
-    "1.1.2": {
-      "version": "1.1.2",
-      "date": "2027-02-01",
-      "tag": "preview",
-      "title": { "zh": "预览版本", "en": "Preview release" },
-      "summary": {
-        "zh": "下一阶段功能的预览版本，欢迎反馈。",
-        "en": "Preview of upcoming features; feedback welcome."
-      },
-      "items": {
-        "zh": ["新增功能预览", "已知问题修复"],
-        "en": ["Preview of new features", "Known issue fixes"]
-      },
-      "downloads": [
-        { "label": { "zh": "Windows 版", "en": "Windows build" }, "url": "#", "placeholder": true },
-        { "label": { "zh": "GitHub Releases", "en": "GitHub Releases" }, "url": "#", "placeholder": true }
+        { "label": { "zh": "Windows 安装包", "en": "Windows installer" }, "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.1.1/SpatialX-Setup-1.1.1.exe" },
+        { "label": { "zh": "备用：源码 ZIP", "en": "Backup: source ZIP" }, "url": "https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.1.1/SpatialX-v1.1.1.zip" }
       ]
     }
   }

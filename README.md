@@ -16,11 +16,15 @@ SpatialX 的独立下载官网：纯 HTML / CSS / JS，无构建步骤、无外�
 ## 公网地址（GitHub Pages）
 
 - 下载页：https://choiengineering.github.io/spatialx-web/
-- 本站 ZIP 直链（主下载）：https://choiengineering.github.io/spatialx-web/downloads/SpatialX-v1.0.0.zip
-- 备用（GitHub Release）：https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.0/SpatialX-v1.0.0.zip
+- Windows 桌面安装包（主下载，GitHub Release 直链）：https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Setup-1.0.1.exe
+- Windows 便携版 exe：https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Portable-1.0.1.exe
+- macOS 安装包：构建中（需在 Mac / GitHub Actions 构建签名，暂未发布）
+- 备用：本站源码 ZIP 直链：https://choiengineering.github.io/spatialx-web/downloads/SpatialX-v1.0.1.zip
+- 备用：GitHub Release ZIP：https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-v1.0.1.zip
+- Release 页：https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.1
 - 仓库：https://github.com/CHOIENGINEERING/SpatialX
 
-仓库 `CHOIENGINEERING/spatialx-web`（公开，`main` 分支根目录，已启用 GitHub Pages）。页面主下载按钮与 `releases.json` 第一条均指向同站 `downloads/SpatialX-v1.0.0.zip`，GitHub Releases 仅作备用。
+仓库 `CHOIENGINEERING/spatialx-web`（公开，`main` 分支根目录，已启用 GitHub Pages）。页面主下载按钮与 `releases.json` 第一条均指向 Windows 桌面安装包（GitHub Release 资产直链），下一版起可继续用大文件放 Release、小 ZIP 放本站 `downloads/` 的方式。
 
 ## 本地预览（仅开发调试，不是对外下载地址）
 
@@ -66,16 +70,17 @@ python -m http.server 8080
 ## 上线前需要替换的占位
 
 - **Logo / 头像**（已换成真实应用图标）：直接复用 SpatialX 公开包里的 `assets/icons/`（`icon.svg`、`icon-192.png`、`icon-512.png`、`apple-touch-icon.png`），页面顶部与页脚用 `assets/icons/icon-192.png`，`<head>` 里登记 favicon / apple-touch-icon。当前无图片占位、无裂图。
-- **链接**（已全部指向真实地址，v1.0.0 已发布）：
+- **链接**（已全部指向真实地址，最新 v1.0.1 桌面版）：
   - 仓库：https://github.com/CHOIENGINEERING/SpatialX
-  - Release：https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.0
-  - 本站 ZIP 直链（主下载）：`downloads/SpatialX-v1.0.0.zip`（随站点一起部署在 Pages，例如 https://choiengineering.github.io/spatialx-web/downloads/SpatialX-v1.0.0.zip）
-  - 备用 ZIP：https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.0/SpatialX-v1.0.0.zip
+  - Release v1.0.1：https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.1
+  - Windows 安装包（主下载）：https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Setup-1.0.1.exe
+  - 本站源码 ZIP 直链（备用）：`downloads/SpatialX-v1.0.1.zip`
+  - 备用 ZIP：https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-v1.0.1.zip
   - 页脚 MIT License 指向仓库 LICENSE 文件。
 
 ## 说明
 
 - 功能网格只列 v1.0 真实已有能力；Pro / Pro Max 区域明确标注「规划中 · Roadmap」，并声明 v1.0 免费开源、暂不设付费墙，未来再考虑月 / 年订阅。
-- 平台徽章：Windows / 桌面 PC / PWA 标注「已支持」，Android / iOS 标注「路线图」。
+- 平台徽章：Windows / 桌面 PC / PWA 标注「已支持」，Android / iOS 标注「路线图」；主推 Windows 桌面安装包，macOS 标注构建中。
 - 主题默认跟随系统 `prefers-color-scheme`，手动切换后记在 `localStorage`（`spatialx_theme`）；语言记在 `spatialx_lang`。
 - 许可：MIT License。

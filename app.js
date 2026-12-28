@@ -12,8 +12,41 @@
      以 file:// 直接打开页面时，部分浏览器会拦截 fetch('releases.json')，
      此时使用这份内置 v1.0，保证版本区仍可正常显示。 */
   var FALLBACK_DATA = {
-    latest: '1.0',
+    latest: '1.0.1',
     releases: [
+      {
+        version: '1.0.1',
+        date: '2026-12-28',
+        tag: 'stable',
+        title: { zh: '桌面安装版 v1.0.1', en: 'Desktop installer v1.0.1' },
+        summary: {
+          zh: '新增 Windows 桌面安装包：下载后双击安装即可打开 SpatialX，不需要 Node.js、run.bat 或终端。',
+          en: 'Adds the Windows desktop installer: download, double-click, and SpatialX opens directly — no Node.js, no run.bat, no terminal.'
+        },
+        items: {
+          zh: [
+            'Windows 桌面安装包（SpatialX-Setup-1.0.1.exe）与便携版 exe，自动启动本地服务并直接打开窗口',
+            '关闭窗口自动退出本地服务，数据保存在用户目录（Windows %APPDATA%\\SpatialX）',
+            'macOS dmg 构建配置与 GitHub Actions 已准备（需在 Mac / Actions 构建签名，暂未发布）',
+            '保留源码 ZIP、PWA 与手动 node server.js 方式作为备用'
+          ],
+          en: [
+            'Windows desktop installer (SpatialX-Setup-1.0.1.exe) and portable exe; starts the local server and opens the window directly',
+            'Closing the window stops the local server automatically; data is stored in userData (Windows %APPDATA%\\SpatialX)',
+            'macOS dmg build config + GitHub Actions workflow prepared (must be built/signed on macOS or Actions; not published yet)',
+            'Source ZIP, PWA and manual node server.js remain available as backups'
+          ]
+        },
+        downloads: [
+          { label: { zh: 'Windows 桌面安装包（Setup .exe，推荐）', en: 'Windows desktop installer (Setup .exe, recommended)' }, url: 'https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Setup-1.0.1.exe' },
+          { label: { zh: 'Windows 便携版（单文件 exe，免安装）', en: 'Windows portable (single .exe, no install)' }, url: 'https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-Portable-1.0.1.exe' },
+          { label: { zh: 'macOS 安装包（.dmg，构建中）', en: 'macOS installer (.dmg, build in progress)' }, url: 'https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.1' },
+          { label: { zh: '备用：源码 ZIP（本站直链）', en: 'Backup: source ZIP (this site)' }, url: 'downloads/SpatialX-v1.0.1.zip' },
+          { label: { zh: '备用：GitHub Release ZIP', en: 'Backup: GitHub Release ZIP' }, url: 'https://github.com/CHOIENGINEERING/SpatialX/releases/download/v1.0.1/SpatialX-v1.0.1.zip' },
+          { label: { zh: 'GitHub Releases 页面', en: 'GitHub Releases page' }, url: 'https://github.com/CHOIENGINEERING/SpatialX/releases/tag/v1.0.1' },
+          { label: { zh: 'GitHub 源码仓库', en: 'GitHub repository' }, url: 'https://github.com/CHOIENGINEERING/SpatialX' }
+        ]
+      },
       {
         version: '1.0',
         date: '2026-12-27',
@@ -74,16 +107,25 @@
       'plat.supported': '已支持',
       'plat.pc': '桌面 PC',
       'plat.roadmap': '路线图',
-      'hero.download': '下载 v1.0',
+      'hero.download': '下载 Windows 安装包 v1.0.1',
+      'hero.mac': 'macOS 版 · 构建中（查看 Releases）',
+      'hero.zip': '备用：ZIP / 手动方式',
       'hero.releases': '备用：GitHub Releases',
-      'hero.note': '免费开源 · 无需账号 · 不依赖云端 API · 数据保存在本地',
-      'start.kicker': '快速开始',
-      'start.title': '四步跑起来',
-      'start.desc': 'Windows / PC 本地运行，需要 Node.js 18 或更高版本；运行时零 npm 依赖。',
-      'start.s1': '下载 SpatialX-v1.0.0.zip（页面顶部「下载 v1.0」按钮，本站直链；下载失败时用 GitHub Releases 备用链接）',
-      'start.s2': '解压到 SpatialX 目录（例如 D:\\SpatialX，解压后应能看到 server.js 与 run.bat）',
-      'start.s3': '双击 run.bat，或在 SpatialX 目录执行：cd /d <你的路径>\\SpatialX 然后运行 node server.js',
-      'start.s4': '打开浏览器访问 http://localhost:8000',
+      'hero.note': '下载直接安装桌面版 · 无需 Node.js · 无需 run.bat · 无需开终端 · 数据保存在本地',
+      'start.kicker': '直接安装',
+      'start.title': '下载安装包，双击安装即可',
+      'start.desc': '主推桌面版安装包，不需要手动开终端。原 ZIP / PWA / node server.js 方式保留为备用。',
+      'start.win.t': 'Windows 桌面版（推荐）',
+      'start.win.d': '下载 SpatialX-Setup-1.0.1.exe（约 80 MB），双击安装后从开始菜单启动 SpatialX 窗口；数据保存在 %APPDATA%\\SpatialX。',
+      'start.win.btn': '下载 Windows 安装包',
+      'start.win.portable': '或下载便携版 exe（免安装）',
+      'start.mac.t': 'macOS 桌面版',
+      'start.mac.d': 'macOS 安装包（.dmg）构建中：需要在 Mac 或 GitHub Actions 上构建/签名，暂未发布。可先查看 GitHub Releases。',
+      'start.mac.btn': '查看 Releases（构建中）',
+      'start.zip.t': '备用：ZIP / PWA / 手动 node',
+      'start.zip.d': '源码 ZIP（约 2 MB）解压后双击 run.bat 或执行 node server.js（需 Node.js 18+），浏览器打开 http://localhost:8000；浏览器里可「安装应用」为 PWA。仅作备用。',
+      'start.zip.btn': '下载 ZIP（本站直链）',
+
       'features.kicker': '功能',
       'features.title': 'v1.0 已经具备的能力',
       'features.desc': '以下均为当前版本真实可用的功能，不带规划项。',
@@ -172,16 +214,25 @@
       'plat.supported': 'Supported',
       'plat.pc': 'Desktop PC',
       'plat.roadmap': 'Roadmap',
-      'hero.download': 'Download v1.0',
+      'hero.download': 'Download Windows installer v1.0.1',
+      'hero.mac': 'macOS build · in progress (Releases)',
+      'hero.zip': 'Backup: ZIP / manual mode',
       'hero.releases': 'Backup: GitHub Releases',
-      'hero.note': 'Free & open source · No account required · No cloud API dependency · Data stays local',
-      'start.kicker': 'Quick start',
-      'start.title': 'Up and running in four steps',
-      'start.desc': 'Runs locally on Windows / PC. Requires Node.js 18 or newer; zero npm dependencies at runtime.',
-      'start.s1': 'Download SpatialX-v1.0.0.zip (the primary “Download v1.0” button, served from this site; use the GitHub Releases backup link if it fails)',
-      'start.s2': 'Extract it into a SpatialX folder (e.g. D:\\SpatialX; you should see server.js and run.bat inside)',
-      'start.s3': 'Double-click run.bat, or open a terminal in SpatialX and run: cd /d <your path>\\SpatialX then node server.js',
-      'start.s4': 'Open http://localhost:8000 in your browser',
+      'hero.note': 'Install the desktop app directly · No Node.js · No run.bat · No terminal · Data stays local',
+      'start.kicker': 'Direct install',
+      'start.title': 'Download the installer and double-click',
+      'start.desc': 'The desktop installer is the recommended way — no terminal needed. The ZIP / PWA / node server.js methods remain as backups.',
+      'start.win.t': 'Windows desktop (recommended)',
+      'start.win.d': 'Download SpatialX-Setup-1.0.1.exe (~80 MB), install it, then launch SpatialX from the Start Menu; data is stored in %APPDATA%\\SpatialX.',
+      'start.win.btn': 'Download Windows installer',
+      'start.win.portable': 'or portable .exe (no installation)',
+      'start.mac.t': 'macOS desktop',
+      'start.mac.d': 'macOS .dmg build in progress: must be built/signed on a Mac or via GitHub Actions; not published yet. Check GitHub Releases.',
+      'start.mac.btn': 'View Releases (in progress)',
+      'start.zip.t': 'Backup: ZIP / PWA / manual node',
+      'start.zip.d': 'Source ZIP (~2 MB): extract, then double-click run.bat or run node server.js (Node.js 18+), open http://localhost:8000 in the browser; you can also “Install app” as a PWA. Backup only.',
+      'start.zip.btn': 'Download ZIP (this site)',
+
       'features.kicker': 'Features',
       'features.title': 'What v1.0 already ships',
       'features.desc': 'Everything below is genuinely available in the current version — no roadmap items here.',
@@ -253,7 +304,7 @@
       'footer.tag': 'Local-first engineering knowledge canvas',
       'footer.about': 'About',
       'footer.download': 'Download',
-      'footer.platform': 'Supports Windows / PWA'
+      'footer.platform': 'Supports Windows desktop / macOS (in progress) / PWA backup'
     }
   };
 
@@ -452,8 +503,6 @@
     var latest = latestRelease();
     if (!btn || !latest) return;
 
-    btn.textContent = (state.lang === 'zh' ? '下载 v' : 'Download v') + latest.version;
-
     var real = null;
     if (Array.isArray(latest.downloads)) {
       for (var i = 0; i < latest.downloads.length; i++) {
@@ -461,6 +510,10 @@
         if (d && d.url && d.url !== '#' && d.placeholder !== true) { real = String(d.url); break; }
       }
     }
+    var firstIsExe = !!(real && /\.exe(\?|$)/i.test(real));
+    btn.textContent = firstIsExe
+      ? (state.lang === 'zh' ? '下载 Windows 安装包 v' : 'Download Windows installer v') + latest.version
+      : (state.lang === 'zh' ? '下载 v' : 'Download v') + latest.version;
     if (real) {
       btn.setAttribute('href', real);
       if (/^https?:\/\//i.test(real)) {
